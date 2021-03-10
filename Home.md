@@ -1,6 +1,5 @@
 # Projeto de Prática Profissional em Análise e Desenvolvimento de Sistemas
 
-***
 
 Análise e Desenvolvimento de Sistemas - 2021 | 5°<br>
 Universidade Presbiteriana Mackenzie<br>
