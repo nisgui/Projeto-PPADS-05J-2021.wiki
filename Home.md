@@ -2,9 +2,9 @@
 
 ***
 
-Análise e Desenvolvimento de Sistemas - 2021 | 5°
-Universidade Presbiteriana Mackenzie
-Professor Orientador: Prof. Tomaz Mikio Sasaki
+Análise e Desenvolvimento de Sistemas - 2021 | 5°<br>
+Universidade Presbiteriana Mackenzie<br>
+Professor Orientador: Prof. Tomaz Mikio Sasaki<br>
 
 Integrantes:
 
